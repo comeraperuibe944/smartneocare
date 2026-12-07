@@ -898,12 +898,12 @@
 
             <article class="tl-entry is-milestone">
                 <p class="tl-date">2025 – 2027 · Fase 6</p>
-                <h3>Execução local em WebAssembly, registro no INPI, WORCAP 2026 e IEEE ACDSA 2027 (Juan Santos Trigo Nasser)</h3>
+                <h3>Execução local em WebAssembly, registro no INPI, ERMAC 2026, WORCAP 2026 e IEEE ACDSA 2027 (Juan Santos Trigo Nasser)</h3>
                 <p>
-                    Nos ciclos PIVICT e PIBITI-CNPq de 2025 e 2026 no IFSP Campus Jacareí, Juan Santos Trigo Nasser (prontuário JC3033821) partiu de um protótipo cliente-servidor (Anvil Uplink e Google Colab) e de um benchmark de seis redes de Transfer Learning com StratifiedGroupKFold por paciente, migrando depois toda a inferência para execução local no navegador em ONNX INT8 via WebAssembly (PWA), dispensando conexão com servidores externos.
+                    Nos ciclos PIVICT e PIBITI-CNPq de 2025 e 2026 no IFSP Campus Jacareí, Juan Santos Trigo Nasser (prontuário JC3033821) partiu de um protótipo cliente-servidor (Anvil Uplink e Google Colab) e de um benchmark de seis redes de Transfer Learning com StratifiedGroupKFold por paciente, migrando depois toda a inferência para execução local no navegador em ONNX INT8 via WebAssembly (PWA) e construindo o portal web do projeto no GitHub Pages (incluindo este memorial).
                 </p>
                 <p>
-                    A cascata embarcada une o detector YOLO11s (mAP@50 de 98,3%, precisão de 98,2% e recall de 96,9%, sem falhas em 120 fotos hospitalares) à rede multimodal SmartNeoCareDefinitiveNet, treinada em 2.852 recortes de 143 neonatos com MobileNetV2 e 20 variáveis colorimétricas CIELAB e clínicas (AUC-ROC de 0,9685 para anemia, 0,9847 para icterícia ativa e MAE de 1,60 g/dL para hemoglobina). Em setembro de 2026, o trabalho foi apresentado no XXVI WORCAP (INPE), depositado no Zenodo e registrado no INPI (BR 51 2026 008047-9), seguido pela submissão ao IEEE ACDSA 2027 e pelo planejamento da validação clínica em 2027.
+                    A cascata embarcada une o detector YOLO11s (mAP@50 de 98,3%, precisão de 98,2% e recall de 96,9%, sem falhas em 120 fotos hospitalares) à rede multimodal SmartNeoCareDefinitiveNet, treinada em 2.852 recortes de 143 neonatos com MobileNetV2 e 20 variáveis colorimétricas CIELAB e clínicas (AUC-ROC de 0,9685 para anemia, 0,9847 para icterícia ativa e MAE de 1,60 g/dL para hemoglobina). Em 2026, o trabalho foi apresentado no ERMAC 2026 e no XXVI WORCAP (INPE), depositado no Zenodo e registrado no INPI (BR 51 2026 008047-9), seguido pela submissão ao IEEE ACDSA 2027 e pelo planejamento da validação clínica em 2027.
                 </p>
                 <p class="tl-meta">
                     Fontes: <a href="../artigo%20corrigido/poster%20novo.pdf" target="_blank">pôster WORCAP 2026</a>, <a href="https://zenodo.org/records/22983924" target="_blank" rel="noopener">Zenodo #22983924</a>, <a href="../ACDSA_Paper_SmartNeoCare_6Pages.pdf" target="_blank">artigo IEEE ACDSA (PDF)</a> e <a href="https://revistas.inpi.gov.br/pdf/Programa_de_computador2908.pdf" target="_blank" rel="noopener">RPI INPI nº 2908</a>.
@@ -986,7 +986,7 @@
                         Doutora em Biologia Funcional e Molecular pela UNICAMP (2005), docente do ITA e chefe do Laboratório de Bioengenharia (LabBio/LBE). Coautora do registro INPI BR 51 2026 008047-9 e dos artigos publicados no 16º CONICT/IFSP e no XXVIII ENCITA/ITA 2025.
                     </p>
                     <div class="person-links">
-                        <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4727858Y4" target="_blank" rel="noopener">Lattes</a> ·
+                        <a href="http://lattes.cnpq.br/4525582485965064" target="_blank" rel="noopener">Lattes</a> ·
                         <a href="https://orcid.org/0000-0003-3162-3078" target="_blank" rel="noopener">ORCID</a> ·
                         <a href="https://www.lbe.ita.br/" target="_blank" rel="noopener">LabBio ITA</a> ·
                         <a href="https://scholar.google.com/citations?user=qJLQNQ0AAAAJ&amp;hl=pt-BR" target="_blank" rel="noopener">Scholar</a>
@@ -1006,7 +1006,8 @@
                     <div class="person-links">
                         <a href="http://lattes.cnpq.br/4054544728456101" target="_blank" rel="noopener">Lattes</a> ·
                         <a href="https://orcid.org/0000-0003-2582-9045" target="_blank" rel="noopener">ORCID</a> ·
-                        <a href="https://bv.fapesp.br/pt/pesquisador/99800/esther-angelica-luiz-ferreira/" target="_blank" rel="noopener">BV FAPESP</a>
+                        <a href="https://dor.ufscar.br/team/dra-esther-angelica-luiz-ferreira/" target="_blank" rel="noopener">DOR UFSCar</a> ·
+                        <a href="https://bv.fapesp.br/pt/pesquisador/727602/esther-angelica-luiz-ferreira/" target="_blank" rel="noopener">BV FAPESP</a>
                     </div>
                 </div>
             </div>
@@ -1023,26 +1024,11 @@
                     <div class="person-role">Bolsista PIVICT / PIBITI-CNPq · 2025–2026</div>
                     <div class="person-affil">ADS, IFSP Campus Jacareí (JC3033821)</div>
                     <p class="person-bio">
-                        Treinou o detector YOLO11s, executou o benchmark de seis redes de Transfer Learning sob StratifiedGroupKFold, criou a rede multimodal SmartNeoCareDefinitiveNet e embarcou o sistema em WebAssembly/ONNX INT8 (PWA). Primeiro autor no WORCAP 2026, Zenodo e IEEE ACDSA 2027.
+                        Treinou o detector YOLO11s, conduziu o benchmark de seis redes de Transfer Learning sob StratifiedGroupKFold e criou a rede multimodal SmartNeoCareDefinitiveNet, embarcando a inferência localmente em WebAssembly/ONNX INT8 (PWA). Também desenvolveu o portal web do Smart NeoCare no GitHub Pages (incluindo esta página memorial) e é primeiro autor nos trabalhos do ERMAC 2026, XXVI WORCAP 2026 (INPE), Zenodo e IEEE ACDSA 2027.
                     </p>
                     <div class="person-links">
                         <a href="https://github.com/comeraperuibe944/smartneocare" target="_blank" rel="noopener">Smart NeoCare (GitHub)</a> ·
                         <a href="https://zenodo.org/records/22983924" target="_blank" rel="noopener">Zenodo</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="person">
-                <img class="person-photo is-placeholder" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%23E5E7EB'/%3E%3Ccircle cx='60' cy='45' r='21' fill='%239CA3AF'/%3E%3Cpath d='M22 108c0-21 17-36 38-36s38 15 38 36z' fill='%239CA3AF'/%3E%3C/svg%3E" alt="Heitor Vinicius Silva de Siqueira" width="76" height="76">
-                <div class="person-body">
-                    <div class="person-name">Heitor Vinicius Silva de Siqueira</div>
-                    <div class="person-role">Bolsista PIBIC-ITA · 2024</div>
-                    <div class="person-affil">UNIP / Instituto Tecnológico de Aeronáutica (ITA)</div>
-                    <p class="person-bio">
-                        Desenvolveu o primeiro back-end de IA do Projeto Dedinhos (relatório de junho de 2024): segmentação no Roboflow, detecção com YOLOv8, script OpenCV de recorte automático de unhas, testes no Orange (86,93% em 1.683 instâncias) e rede convolucional de 314 camadas em código.
-                    </p>
-                    <div class="person-links">
-                        Identificador: heisilva1807
                     </div>
                 </div>
             </div>
@@ -1076,6 +1062,21 @@
                     <div class="person-links">
                         <a href="../docs/Artigo_ENCITA_2025_Yan_Benjamin.pdf" target="_blank">Artigo ENCITA 2025</a> ·
                         <a href="https://www.escavador.com/sobre/2051781409/yan-benjamin-pereira" target="_blank" rel="noopener">Escavador</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person">
+                <img class="person-photo is-placeholder" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%23E5E7EB'/%3E%3Ccircle cx='60' cy='45' r='21' fill='%239CA3AF'/%3E%3Cpath d='M22 108c0-21 17-36 38-36s38 15 38 36z' fill='%239CA3AF'/%3E%3C/svg%3E" alt="Heitor Vinicius Silva de Siqueira" width="76" height="76">
+                <div class="person-body">
+                    <div class="person-name">Heitor Vinicius Silva de Siqueira</div>
+                    <div class="person-role">Bolsista PIBIC-ITA · 2024</div>
+                    <div class="person-affil">UNIP / Instituto Tecnológico de Aeronáutica (ITA)</div>
+                    <p class="person-bio">
+                        Desenvolveu o primeiro back-end de IA do Projeto Dedinhos (relatório de junho de 2024): segmentação no Roboflow, detecção com YOLOv8, script OpenCV de recorte automático de unhas, testes no Orange (86,93% em 1.683 instâncias) e rede convolucional de 314 camadas em código.
+                    </p>
+                    <div class="person-links">
+                        Identificador: heisilva1807
                     </div>
                 </div>
             </div>
